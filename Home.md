@@ -6,12 +6,12 @@ You can stop sharing your location and create a new link any time.
 WHAT FOR: track your fleet, cargo, partner online, allow customers to track shipments or let your friends find you easily, while at concert or a big party in real time.
 
 # Development summary
-CR:Tested on Windows Phone 8 (native)
+## CR:Tested on Windows Phone 8 (native)
 https://www.microsoft.com/en-us/store/apps/track-my-location/9nblggh5fx1j
-CR: Tested and works on Android  (xamarin)
-Beta: Developer tested and works on IOS
+## CR: Tested and works on Android  (xamarin)
+## Beta: Developer tested and works on IOS
 
-Windows universal prototype works with Cortana (UWP)
+## Windows universal prototype works with Cortana (UWP)
 
 ## App was done by our interns, check out what You can learn.  
 https://www.pgs-soft.com/how-we-work/
